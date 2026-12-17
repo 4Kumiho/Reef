@@ -12,11 +12,14 @@ Window {
     visibility: Window.Maximized
     title: Store.bar.nome + " · Staff"
     color: Theme.night
+    // finestra ridotta a icona: la Cronologia si richiude
+    onVisibilityChanged: if (win.visibility === Window.Minimized) Cronologia.blocca()
 
     Component.onCompleted: {
         Ui.host = win;
         Store.avvia();
         Cronologia.carica();
+        Carta.carica();
     }
 
     // Aggiorna i tempi "aperto da…" ogni 30 secondi
@@ -83,6 +86,7 @@ Window {
                                : Store.view === "tavolo" ? cTavolo
                                : Store.view === "menu" ? cMenu
                                : Store.view === "pdf" ? cPdf
+                               : Store.view === "carta" ? cCarta
                                : Store.view === "cronologia" ? cCrono : null
             }
         }
@@ -91,6 +95,7 @@ Window {
     Component { id: cTavolo; TavoloView { scrollY: pagina.contentY; viewTop: contenuto.y; altezzaFinestra: win.height } }
     Component { id: cMenu; MenuView {} }
     Component { id: cPdf; PdfView {} }
+    Component { id: cCarta; CartaView { scrollY: pagina.contentY; viewTop: contenuto.y; altezzaFinestra: win.height } }
     Component { id: cCrono; CronologiaView {} }
 
     Connections {
@@ -144,13 +149,19 @@ Window {
     // Cronologia: frecce ← → per il periodo precedente / successivo
     Shortcut {
         sequence: "Left"
-        enabled: !overlay.aperta && Store.view === "cronologia" && Cronologia.puoIndietro()
+        enabled: !overlay.aperta && Store.view === "cronologia" && Cronologia.aperta && Cronologia.puoIndietro()
         onActivated: Cronologia.sposta(-1)
     }
     Shortcut {
         sequence: "Right"
-        enabled: !overlay.aperta && Store.view === "cronologia" && Cronologia.puoAvanti()
+        enabled: !overlay.aperta && Store.view === "cronologia" && Cronologia.aperta && Cronologia.puoAvanti()
         onActivated: Cronologia.sposta(1)
+    }
+    // menu cartaceo: Ctrl+S salva le pagine modificate
+    Shortcut {
+        sequence: "Ctrl+S"
+        enabled: !overlay.aperta && Store.view === "carta" && !!pageLoader.item
+        onActivated: pageLoader.item.salva()
     }
     // zoom di «Visualizza menu» con + e −
     Shortcut {

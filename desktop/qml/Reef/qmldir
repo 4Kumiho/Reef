@@ -36,3 +36,7 @@ CronoTavoli 1.0 CronoTavoli.qml
 GraficoBarre 1.0 GraficoBarre.qml
 Riquadro 1.0 Riquadro.qml
 RigaProdotto 1.0 RigaProdotto.qml
+CronoBlocco 1.0 CronoBlocco.qml
+singleton Carta 1.0 Carta.qml
+CartaView 1.0 CartaView.qml
+RigaCarta 1.0 RigaCarta.qml

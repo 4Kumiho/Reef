@@ -20,6 +20,7 @@ QtObject {
     readonly property color creamLine: Qt.rgba(235 / 255, 196 / 255, 133 / 255, 0.5)
     readonly property color red: "#a34849"
     readonly property color redHi: "#e0605c"
+    readonly property color redHover: "#ea7f7b"
     readonly property color redSoft: Qt.rgba(224 / 255, 96 / 255, 92 / 255, 0.12)
     readonly property color redLine: Qt.rgba(224 / 255, 96 / 255, 92 / 255, 0.6)
 

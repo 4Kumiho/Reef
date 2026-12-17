@@ -191,12 +191,9 @@ Item {
                             return n ? b(n) + " " + Store.plurale(n, "aperto", "aperti") + " · " + b(Store.euro(Store.totaleAperti())) + " da incassare"
                                      : "Nessun tavolo aperto";
                         }
-                        if (modelData.vai === "pdf") return "Il menu del locale · " + b("14") + " pagine";
-                        if (modelData.vai === "cronologia") {
-                            Cronologia.rev;
-                            const s = Cronologia.stasera();
-                            return s.cent ? "Stasera " + b(Store.euro(s.cent)) + " incassati" : "Serate, incassi, prodotti più venduti";
-                        }
+                        if (modelData.vai === "pdf") return "Il menu del locale · " + b(Carta.menu.pagine.length) + " pagine · da modificare e stampare";
+                        // gli incassi sono riservati: qui non si mostrano
+                        if (modelData.vai === "cronologia") return "Con password · serate, incassi, eventi";
                         const agg = Store.dataMenu();
                         return b(Store.menu.drinks.length) + " voci · prezzi e prodotti" + (agg ? " · aggiornato il " + Store.esc(agg) : "");
                     }

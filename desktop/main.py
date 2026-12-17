@@ -4,12 +4,17 @@ Reef Café · Staff — app desktop (Python + Qt/QML).
 Questo file avvia la finestra e si occupa solo dei file:
 - i tavoli e il menu sono salvati in JSON nella cartella «dati» accanto all'eseguibile
   (se la cartella non è scrivibile, in %LOCALAPPDATA%\\Reef Staff\\dati);
-- al primo avvio il menu parte dalla copia predefinita (desktop/assets/menu.json).
+- al primo avvio il menu parte dalla copia predefinita (desktop/assets/menu.json);
+- il menu cartaceo (pagine da stampare) parte da desktop/assets/menu-carta.json e si disegna con menu_carta.py;
+- la password della Cronologia: se ne salva solo l'impronta (dati/cronologia-chiave.json).
 L'interfaccia e tutta la logica dell'app sono in qml/Reef/.
 """
 import ctypes
+import hashlib
+import hmac
 import json
 import os
+import secrets
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -24,6 +29,8 @@ from PySide6.QtCore import QLockFile, QObject, QtMsgType, QUrl, Slot, qInstallMe
 from PySide6.QtGui import QFontDatabase, QGuiApplication, QIcon
 from PySide6.QtQml import QQmlApplicationEngine
 from PySide6.QtQuick import QQuickWindow
+
+import menu_carta
 
 NOME_APP = "Reef Staff"
 
@@ -104,15 +111,23 @@ def salva_sicuro(p: Path, testo: str) -> bool:
         return False
 
 
+# Password di riserva del proprietario: apre sempre la Cronologia, anche se la password del titolare
+# è stata cambiata o dimenticata, e non si può cambiare dall'app. È la stessa dell'app Déjà Vu;
+# qui c'è solo la sua impronta, non la password.
+MAESTRA_SALE = "dejavu-titolare"
+MAESTRA_IMPRONTA = "sha256:2de5f336d748945cb41087b967ee33251f994fb246505a1e39d1b4fcd5db2ec2"
+
+
 class Backend(QObject):
     """Lettura e scrittura dei file, chiamate dall'interfaccia QML."""
 
     def __init__(self, dati: Path):
         super().__init__()
         self.dati = dati
+        self.anteprime = menu_carta.Anteprime(ASSETS)
 
     def _file(self, nome: str) -> Path:
-        if nome not in ("tavoli", "menu"):
+        if nome not in ("tavoli", "menu", "eventi", "menu-carta"):
             raise ValueError(nome)
         return self.dati / f"{nome}.json"
 
@@ -183,6 +198,45 @@ class Backend(QObject):
                 return salva_sicuro(p, json.dumps(nuova, ensure_ascii=False, separators=(",", ":")))
         return False
 
+    # ---------- Password del titolare per la Cronologia ----------
+    # Si salva solo l'impronta (SHA-256 con un sale casuale), mai la password in chiaro.
+    # Stesso formato dell'app Déjà Vu: dati/cronologia-chiave.json = { "sale": ..., "impronta": "sha256:..." }
+    @staticmethod
+    def _impronta(password: str, sale: str) -> str:
+        return "sha256:" + hashlib.sha256(f"{sale}:{password}".encode("utf-8")).hexdigest()
+
+    def _chiave(self) -> dict:
+        p = self.dati / "cronologia-chiave.json"
+        for f in (p, p.with_suffix(".json.bak")):
+            try:
+                c = json.loads(f.read_text(encoding="utf-8"))
+                if isinstance(c, dict) and c.get("sale") and c.get("impronta"):
+                    return c
+            except (OSError, ValueError):
+                continue
+        return {}
+
+    @Slot(result=bool)
+    def passwordImpostata(self) -> bool:
+        return bool(self._chiave())
+
+    @Slot(str, result=bool)
+    def passwordMaestra(self, password: str) -> bool:
+        return hmac.compare_digest(self._impronta(password, MAESTRA_SALE), MAESTRA_IMPRONTA)
+
+    @Slot(str, result=bool)
+    def passwordGiusta(self, password: str) -> bool:
+        if self.passwordMaestra(password):
+            return True
+        c = self._chiave()
+        return bool(c) and hmac.compare_digest(self._impronta(password, c["sale"]), c["impronta"])
+
+    @Slot(str, result=bool)
+    def impostaPassword(self, password: str) -> bool:
+        sale = secrets.token_hex(16)
+        testo = json.dumps({"sale": sale, "impronta": self._impronta(password, sale)})
+        return salva_sicuro(self.dati / "cronologia-chiave.json", testo)
+
     @Slot(result=str)
     def menuPredefinito(self) -> str:
         return (ASSETS / "menu.json").read_text(encoding="utf-8")
@@ -192,10 +246,22 @@ class Backend(QObject):
         """URL di un file di desktop/assets, es. "logo.png"."""
         return QUrl.fromLocalFile(str(ASSETS / percorso)).toString()
 
-    @Slot(result=list)
-    def pagineMenu(self) -> list:
-        """Le pagine del menu cartaceo (immagini create da desktop/menu_pdf.py), in ordine."""
-        return [QUrl.fromLocalFile(str(f)).toString() for f in sorted((ASSETS / "menu-cartaceo").glob("pagina-*.jpg"))]
+    # ---------- Menu cartaceo ----------
+    @Slot(result=str)
+    def cartaPredefinita(self) -> str:
+        return (ASSETS / "menu-carta.json").read_text(encoding="utf-8")
+
+    @Slot(str, str, result=str)
+    def cartaAnteprima(self, chiave: str, testo: str) -> str:
+        """Le pagine da mostrare in image://carta/<chiave>/…; ritorna la scala di ogni pagina (JSON)."""
+        return json.dumps(self.anteprime.imposta(chiave, testo))
+
+    @Slot(str, str, result=bool)
+    def cartaPdf(self, url: str, testo: str) -> bool:
+        try:
+            return menu_carta.pdf(json.loads(testo), ASSETS, QUrl(url).toLocalFile())
+        except (ValueError, OSError):
+            return False
 
     @Slot(result=str)
     def cartellaDati(self) -> str:
@@ -242,11 +308,13 @@ def main() -> int:
 
     for ttf in sorted(ASSETS.glob("Montserrat-*.ttf")):
         QFontDatabase.addApplicationFont(str(ttf))
+    menu_carta.carica_font(ASSETS)
 
     backend = Backend(dati)
     engine = QQmlApplicationEngine()
     engine.addImportPath(str(DESKTOP / "qml"))
     engine.rootContext().setContextProperty("backend", backend)
+    engine.addImageProvider("carta", backend.anteprime)
     engine.load(QUrl.fromLocalFile(str(DESKTOP / "qml" / "Main.qml")))
     if not engine.rootObjects():
         avviso(NOME_APP, "Impossibile avviare l'interfaccia.")

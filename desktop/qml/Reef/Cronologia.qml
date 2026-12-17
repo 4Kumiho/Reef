@@ -4,6 +4,8 @@ import QtQuick
 // Cronologia: tavoli chiusi, incassi per serata, prodotti più venduti.
 // Una «serata» va dalle 8:00 alle 7:59 del giorno dopo: un tavolo pagato all'1:30 di notte conta
 // nella serata del giorno prima. Contano anche gli incassi dei tavoli ancora aperti.
+// Si apre solo con la password del titolare; le serate si possono segnare come eventi.
+// Tutto resta su questo computer (cartella «dati»): niente va online.
 QtObject {
     id: c
 
@@ -11,6 +13,7 @@ QtObject {
     readonly property var loc: Qt.locale("it_IT")
 
     property var voci: []          // tavoli chiusi (dati/cronologia/*.json)
+    property var eventi: ({})      // { "20261017": { nome, nota } }, chiave = serata (dati/eventi.json)
     property bool caricata: false
     property int rev: 0
 
@@ -27,6 +30,9 @@ QtObject {
         let v = [];
         try { v = JSON.parse(backend.leggiCronologia()) } catch (e) {}
         voci = Array.isArray(v) ? v : [];
+        let e = null;
+        try { e = JSON.parse(backend.leggi("eventi")) } catch (err) {}
+        eventi = e && typeof e === "object" && !Array.isArray(e) ? e : {};
         caricata = true;
         rev++;
     }
@@ -37,6 +43,42 @@ QtObject {
         rev++;
         return true;
     }
+
+    /* ---------- Password del titolare ----------
+       La Cronologia si apre con la password, scelta al primo accesso e cambiabile solo da dentro la Cronologia,
+       oppure con la password di riserva del proprietario (main.py). Si richiude uscendo dalla pagina
+       o riducendo a icona la finestra. */
+    property bool aperta: false
+    function blocca() {
+        if (!aperta) return;
+        aperta = false;
+        if (Store.view === "cronologia") Ui.chiudi(null); // chiude anche il dettaglio di un tavolo
+    }
+    function erroreNuovaPassword(p1, p2) { return p1.length < 4 ? "Almeno 4 caratteri." : p1 !== p2 ? "Le due password non sono uguali." : "" }
+
+    /* ---------- Eventi delle serate ---------- */
+    function eventoDi(k) { return eventi[k] || null }
+    function salvaEvento(k, ev) {
+        const nuovi = Store.clona(eventi);
+        if (ev) nuovi[k] = ev; else delete nuovi[k];
+        if (!backend.scrivi("eventi", JSON.stringify(nuovi))) return false;
+        eventi = nuovi;
+        rev++;
+        return true;
+    }
+    // serate con un evento nel periodo scelto, dalla più recente
+    function eventiPeriodo() {
+        const iv = intervallo();
+        return Object.keys(eventi).map(Number).filter(function (k) { return dentro(k, iv) }).sort(function (a, b) { return b - a });
+    }
+
+    /* ---------- Copia della cronologia (file .json scelto dal titolare) ---------- */
+    function testoEsportazione() {
+        // «s» è la serata calcolata al volo: non serve nel file
+        return JSON.stringify({ app: "reef-staff", tipo: "cronologia", esportato: new Date().toISOString(), tavoli: voci, eventi: eventi },
+                              function (k, v) { return k === "s" ? undefined : v }, 1);
+    }
+    function nomeEsportazione() { return "cronologia-reef-" + new Date().toISOString().slice(0, 10) + ".json" }
 
     /* ---------- Serate e periodi ---------- */
     // la serata di un istante, come data a mezzanotte (es. venerdì 17 per l'1:30 di sabato 18)
@@ -75,7 +117,9 @@ QtObject {
         const d = daChiave(k);
         const oggi = serataDi(Date.now());
         const nome = loc.toString(d, "dddd d MMMM yyyy");
-        return k === oggi ? nome + " · stasera" : k === serataDi(Date.now() - 86400000) ? nome + " · ieri" : nome;
+        const ev = eventoDi(k);
+        return (k === oggi ? nome + " · stasera" : k === serataDi(Date.now() - 86400000) ? nome + " · ieri" : nome)
+             + (ev ? " · " + ev.nome : "");
     }
     function etichetta() {
         const iv = intervallo();
@@ -162,7 +206,7 @@ QtObject {
                 pos[chiave(d)] = barre.length;
                 barre.push({
                     etichetta: tipo === "settimana" ? loc.toString(d, "ddd d") : String(d.getDate()),
-                    titolo: etichettaSerata(chiave(d)), cent: 0, serata: chiave(d)
+                    titolo: etichettaSerata(chiave(d)), cent: 0, serata: chiave(d), evento: !!eventoDi(chiave(d))
                 });
             }
             inc.forEach(function (i) { if (pos[i.s] !== undefined) barre[pos[i.s]].cent += i.cent });
@@ -264,14 +308,5 @@ QtObject {
         return Store.menu.drinks.filter(function (d) {
             return !ids[d.id] && (!gruppo || gruppoDi(d.categoria) === gruppo);
         });
-    }
-
-    /* ---------- Per la pagina iniziale ---------- */
-    function stasera() {
-        const oggi = serataDi(Date.now());
-        let cent = 0;
-        const tavoli = {};
-        tuttiIncassi().forEach(function (i) { if (i.s === oggi) { cent += i.cent; tavoli[i.tavolo.id] = true } });
-        return { cent: cent, tavoli: Object.keys(tavoli).length };
     }
 }

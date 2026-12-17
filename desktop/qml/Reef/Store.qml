@@ -26,7 +26,7 @@ QtObject {
     property double ora: Date.now() // aggiornato ogni 30 secondi (tempi «aperto da…»)
 
     /* ---------- Navigazione ---------- */
-    property string view: "home"   // home | tavoli | tavolo | menu | pdf | cronologia
+    property string view: "home"   // home | tavoli | tavolo | menu | pdf | carta | cronologia
     property string tavoloId: ""
     signal navigato()
 
@@ -45,6 +45,7 @@ QtObject {
         pagamento = null;
         pickQ = "";
         tavoloId = v === "tavolo" ? id : "";
+        if (v !== "cronologia") Cronologia.blocca(); // uscendo dalla Cronologia si richiude
         view = v;
         navigato();
     }

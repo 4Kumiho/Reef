@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 
-// Finestra con uno o più campi da compilare (nuovo tavolo, rinomina, voce libera)
+// Finestra con uno o più campi da compilare (nuovo tavolo, rinomina, voce libera, password)
 Item {
     id: d
     property string formato: "small"
@@ -48,6 +48,7 @@ Item {
                     text: modelData.value || ""
                     placeholderText: modelData.placeholder || ""
                     decimale: !!modelData.decimale
+                    echoMode: modelData.password ? TextInput.Password : TextInput.Normal
                     onAccepted: d.invia()
                 }
             }

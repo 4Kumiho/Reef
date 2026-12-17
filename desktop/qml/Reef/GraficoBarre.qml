@@ -1,6 +1,7 @@
 import QtQuick
 
-// Grafico a colonne con una sola serie (incasso). barre: [{ etichetta, titolo, cent }]
+// Grafico a colonne con una sola serie (incasso). barre: [{ etichetta, titolo, cent, evento }]
+// Le serate con un evento sono in rosso.
 // Colonne sottili con l'estremità arrotondata, griglia leggera, valore nel riquadro al passaggio del mouse.
 Item {
     id: g
@@ -72,7 +73,8 @@ Item {
                 y: g.areaH - height
                 width: g.spessore
                 height: Math.max(2, parent.h)
-                color: g.sopra === index ? Theme.creamHover : Theme.cream
+                color: modelData.evento ? (g.sopra === index ? Theme.redHover : Theme.redHi)
+                     : g.sopra === index ? Theme.creamHover : Theme.cream
                 topLeftRadius: Math.min(4, height / 2); topRightRadius: Math.min(4, height / 2)
             }
             T {

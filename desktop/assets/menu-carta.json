@@ -1,0 +1,2670 @@
+{
+ "versione": 1,
+ "pagine": [
+  {
+   "immagine": "copertina"
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Caffetteria",
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAFFÈ",
+     "prezzi": [
+      "1"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAPPUCCINO",
+     "prezzi": [
+      "1,5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAFFÈ CORRETTO",
+     "prezzi": [
+      "1,5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Succhi",
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ARANCIA",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ANANAS",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PESCA",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PERA",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "POMPELMO",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Bibite"
+    },
+    {
+     "tipo": "voce",
+     "nome": "COCA-COLA",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SPRITE",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ESTATHE AL LIMONE",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ESTATHE PESCA",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LEMON SODA",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ACQUA TONICA SCHWEPPES",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ARANCIATA AMARA",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CEDRATA TASSONI",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "REDBULL ENERGY DRINK",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FEVER TREE TONIC",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FEVER TREE GINGER BEER",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FEVER TREE GINGER ALE",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Birre"
+    },
+    {
+     "tipo": "sottotitolo",
+     "testo": "in Bottiglia",
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BECK'S",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CORONA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "STELLA ARTOIS",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BUD",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FRANZISKANER",
+     "prezzi": [
+      "5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "sottotitolo",
+     "testo": "alla Spina",
+     "col": "dx"
+    },
+    {
+     "tipo": "intestazione",
+     "prezzi": [
+      "PICCOLA",
+      "MEDIA"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LOBURG",
+     "prezzi": [
+      "3",
+      "5"
+     ],
+     "col": "dx",
+     "descrizione": "Birra Bionda 5,8%"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SUPER TENNENT'S",
+     "prezzi": [
+      "3,5",
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "Birra Bionda Doppio Malto 9%"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GOOSE",
+     "prezzi": [
+      "3,5",
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "IPA from Chicago 5,9%"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LEFFE ROUGE",
+     "prezzi": [
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "Birra Rossa 6,6%"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Gastronomia sotto azoto",
+     "grande": true
+    },
+    {
+     "tipo": "voce",
+     "nome": "PRIMI PIATTI",
+     "grande": true,
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TORTIGLIONI ALL’ARRABBIATA",
+     "prezzi": [
+      "10"
+     ],
+     "grande": true,
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LASAGNE ALLA BOLOGNESE",
+     "prezzi": [
+      "10"
+     ],
+     "grande": true,
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SPAGHETTI CACIO E PEPE",
+     "prezzi": [
+      "10"
+     ],
+     "grande": true,
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GNOCCHETTI SARDI CON SALSICCIA, POMODORO E PECORINO",
+     "prezzi": [
+      "10"
+     ],
+     "grande": true,
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SECONDI PIATTI",
+     "grande": true,
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "COTOLETTA ALLA MILANESE CON PATATE NOVELLE",
+     "prezzi": [
+      "10"
+     ],
+     "grande": true,
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "POLLO CON RISO BASMATI E CURRY",
+     "prezzi": [
+      "10"
+     ],
+     "grande": true,
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Desserts",
+     "grande": true
+    },
+    {
+     "tipo": "testo",
+     "testo": "Soufflè al cioccolato  € 4",
+     "stile": "corsivo"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Novità",
+     "grande": true
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOJITO AI LAMPONI",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "sx",
+     "descrizione": "Rum Bianco, Lime, Zucchero di Canna, Menta, Soda, Succo ai Lamponi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOJITO ALLA FRAGOLA",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "sx",
+     "descrizione": "Rum Bianco, Lime, Zucchero di Canna, Menta, Soda, Succo alla Fragola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOJITO ALLE MORE",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "sx",
+     "descrizione": "Rum Bianco, Lime, Zucchero di Canna, Menta, Soda, Succo alle More"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOJITO PASSION",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "sx",
+     "descrizione": "Rum Bianco, Passoã, Lime, Zucchero di Canna, Menta, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "RED PASSION",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "sx",
+     "descrizione": "Gin, Passoã, Lime, Succo ai Lamponi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIRIÑA AI LAMPONI",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "dx",
+     "descrizione": "Cachaça, Lime, Zucchero di Canna, Succo ai Lamponi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIRIÑA ALLA FRAGOLA",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "dx",
+     "descrizione": "Cachaça, Lime, Zucchero di Canna, Succo alla Fragola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIRIÑA ALLE MORE",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "dx",
+     "descrizione": "Cachaça, Lime, Zucchero di Canna, Succo alle More"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIROSKA PASSION",
+     "prezzi": [
+      "8"
+     ],
+     "grande": true,
+     "col": "dx",
+     "descrizione": "Cachaça, Passoã, Lime, Zucchero di Canna, Succo all'Ananas"
+    },
+    {
+     "tipo": "nota",
+     "testo": "I succhi ai lamponi, alla fragola e alle more sono preparati da noi.",
+     "colore": "rosso"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Domenica Pinsa",
+     "grande": true
+    },
+    {
+     "tipo": "testo",
+     "testo": "Dalle 18 alle 21, tutte le domeniche, vi proponiamo 2 scelte:",
+     "stile": "corsivo"
+    },
+    {
+     "tipo": "testo",
+     "testo": "Pinsa Classica (mozzarella, pomodoro, rucola, olio)",
+     "stile": "corsivo"
+    },
+    {
+     "tipo": "testo",
+     "testo": "Pinsa a Sorpresa... che varierà ogni domenica",
+     "stile": "corsivo"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Aperitivi analcolici"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CRODINO",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SUCCO DI POMODORO",
+     "prezzi": [
+      "3"
+     ],
+     "col": "dx",
+     "descrizione": "Condito a piacimento"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Aperitivi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SPRITZ",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Aperol, Prosecco, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PIRLO",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Prosecco, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GARIBALDI",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Succo di Arancia"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SPRITZ ELECTRIC",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Prosecco, Blu Curacao, Peach Tree, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AMERICANO",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Vermouth Rosso, Angostura, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VERMUTTINO",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vermouth Rosso, Lemon, Frutta Mista"
+    },
+    {
+     "tipo": "voce",
+     "nome": "NEGRONI",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Vermouth Rosso, Gin"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CARDINALE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Gin, Campari, Vermouth Dry"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SBAGLIATO",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Vermouth Rosso, Prosecco"
+    },
+    {
+     "tipo": "voce",
+     "nome": "NEGROSKY",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Vermouth Rosso, Vodka"
+    },
+    {
+     "tipo": "voce",
+     "nome": "NEGRUM",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Vermouth Rosso, Rum"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SIBERIAN",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Campari, Martini Bianco, Angostura, Vodka"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SAVICEVIC",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Aperol, Montenegro, Angostura, Prosecco, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ROMETA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Aperol, Blu Coracao, Succo di Cramberry, Prosecco, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VALTELLINESE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Aperol, Braulio, Angostura, Prosecco, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CRODISLAND",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Rum, Gin, Triple Sec, Sour, Crodino"
+    },
+    {
+     "tipo": "voce",
+     "nome": "REEF",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Aperol, Succo di Arancia, Angostura"
+    },
+    {
+     "tipo": "voce",
+     "nome": "REEF II",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Aperol, Succo di Pompelmo, Angostura"
+    },
+    {
+     "tipo": "voce",
+     "nome": "HUGO",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "St. Germain, Prosecco, Menta, Sciroppo di Sambuco, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLOODY MARY",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Succo di Pomodoro, Sale, Pepe, Limone, Tabasco, Salsa Worcestershire"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLOODY MARIA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Espolon Tequila, Succo di Pomodoro, Sale, Pepe, Limone, Tabasco, Salsa Worcestershire"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Vini"
+    },
+    {
+     "tipo": "intestazione",
+     "prezzi": [
+      "BICCHIERE",
+      "BOTTIGLIA"
+     ]
+    },
+    {
+     "tipo": "sottotitolo",
+     "testo": "Rossi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CALEPINO VALCALEPIO",
+     "prezzi": [
+      "5",
+      "20"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAMPOFIORIN RIPASSO MASI",
+     "prezzi": [
+      "5",
+      "25"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "L'ATTO CANTINE DEL NOTAIO",
+     "prezzi": [
+      "",
+      "25"
+     ]
+    },
+    {
+     "tipo": "sottotitolo",
+     "testo": "Bianchi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LUGANA PERLA DEL GARDA",
+     "prezzi": [
+      "5",
+      "20"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "RIBOLLA GIALLA ATTEMS",
+     "prezzi": [
+      "5",
+      "25"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "PECORINO ORLANDI",
+     "prezzi": [
+      "",
+      "25"
+     ]
+    },
+    {
+     "tipo": "sottotitolo",
+     "testo": "Bollicine"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PROSECCO ANDREOLA VALDOBBIADENE",
+     "prezzi": [
+      "5",
+      "20"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "FRANCIACORTA BRUT FERGHETTINA",
+     "prezzi": [
+      "6",
+      "30"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "CALEPINO NON DOSATO VALCALEPIO",
+     "prezzi": [
+      "",
+      "30"
+     ]
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Grappe"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLANC E NERI MOSCATO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLANC E NERI REFOSCO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLANC E NERI RISERVA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "STORICA NERA",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Amari"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MONTENEGRO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "JAGERMEISTER",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BRAULIO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FERNET BRANCA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BRANCA MENTA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PETRUS",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LUCANO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AVERNA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "RAMAZZOTTI",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CYNAR",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AMARO DEL CAPO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "HIERBAS IBICENCAS",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CHARTREUSE VERDE",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BRAULIO RISERVA",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MANDRAGOLA",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Whisky"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FOUR ROSES",
+     "prezzi": [
+      "5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "JONNIE WALKER",
+     "prezzi": [
+      "5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "JACK DANIEL'S",
+     "prezzi": [
+      "5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "WILD TURKEY BOURBON/RYE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BULLEIT BOURBON/RYE",
+     "prezzi": [
+      "8"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LAPHROAIG",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ARDBEG",
+     "prezzi": [
+      "10"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "OBAN",
+     "prezzi": [
+      "10"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LAGAVULIN",
+     "prezzi": [
+      "10"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ASKAIG 100° PROOF",
+     "prezzi": [
+      "12"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Liquori"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AMARETTO DISARONNO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BAILEYS",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "COINTREAU",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SAMBUCA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MIRTO ZEDDA PIRAS",
+     "prezzi": [
+      "4"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Vodka",
+     "col": "sx"
+    },
+    {
+     "tipo": "intestazione",
+     "prezzi": [
+      "LISCIO",
+      "DRINK"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SKYY",
+     "prezzi": [
+      "/",
+      "6"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GREY GOOSE",
+     "prezzi": [
+      "7",
+      "9"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BELVEDERE",
+     "prezzi": [
+      "8",
+      "10"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ECLISSE",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SANDEMAN TAWNY PORTO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FRANGELICO",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PASTIS RICARD",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SAINT GERMAIN",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Rum",
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BRUGAL ANEJO",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MATUSALEM",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "DIPLOMATICO RISERVA",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ZACAPA",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Shots"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CHUPITO",
+     "prezzi": [
+      "3,5"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "SHOT DI DISTILLATI E LIQUORI INDUSTRIALI",
+     "prezzi": [
+      "3,5"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "SHOT DI DISTILLATI E LIQUORI PREGIATI",
+     "descrizione": "a partire da",
+     "prezzi": [
+      "5"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "SHOT CON PARTE DI ASSENZIO",
+     "prezzi": [
+      "4"
+     ]
+    },
+    {
+     "tipo": "nota",
+     "testo": "NON SI SERVONO SHOT DI SOLO ASSENZIO",
+     "colore": "bianco"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Gin"
+    },
+    {
+     "tipo": "intestazione",
+     "prezzi": [
+      "LISCIO",
+      "DRINK"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BOMBAY",
+     "prezzi": [
+      "/",
+      "8"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TANQUERAY",
+     "prezzi": [
+      "/",
+      "8"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MARTIN MILLER",
+     "prezzi": [
+      "6",
+      "8"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BULLDOG",
+     "prezzi": [
+      "7",
+      "9"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "HENDRICK’S",
+     "prezzi": [
+      "7",
+      "10"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "intestazione",
+     "prezzi": [
+      "LISCIO",
+      "DRINK"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BROCKMANS",
+     "prezzi": [
+      "7",
+      "10"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "NORDES",
+     "prezzi": [
+      "7",
+      "10"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GIN DEL PROFESSORE",
+     "prezzi": [
+      "8",
+      "10"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MARE",
+     "prezzi": [
+      "8",
+      "10"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MONKEY 47",
+     "prezzi": [
+      "9",
+      "12"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Cocktail"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CUBA LIBRE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Rum, Coca Cola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GIN TONIC",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Gin, Acqua Tonica"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GIN LEMON",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Gin, Lemon Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VODKA TONIC",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Acqua Tonica"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VODKA LEMON",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Lemon Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SCREWDRIVER",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Succo di Arancia"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SALTY DOG",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Succo di Pompelmo"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SEA BREEZE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Succo di Pompelmo, Succo di cranberry"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VODKA SOUR",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Sour"
+    },
+    {
+     "tipo": "voce",
+     "nome": "WHISKEY SOUR",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Whiskey Wild Turkey, Sour"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GIN FIZZ",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Gin, Sour"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TEQUILA SUNRISE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Tequila, Succo d'Arancia, Granatina"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PALOMA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Espolon Tequila, Succo di Lime, Tonica al Pompelmo Rosa"
+    },
+    {
+     "tipo": "voce",
+     "nome": "WHISKEY COLA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Whiskey Wild Turkey, Coca Cola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOSCOW MULE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Succo di Limone, Ginger Beer"
+    },
+    {
+     "tipo": "voce",
+     "nome": "DARK'N STORMY",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Rum Scuro, Succo di Limone, Ginger Beer"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LONDON MULE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Gin, Succo di Limone, Ginger Beer"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MAMIE TAYLOR",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Scotch Whiskey, Succo di Lime, Ginger Beer"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAPE CODDER",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Succo di Cramberry, Lime"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ITALIAN ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Rum, Gin, Disaronno, Sour, Coca Cola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TEXAS ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Rum, Gin, Tequila, Tabasco, Sour, Coca Cola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOTHER F***ER ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Rum, Gin, Triple Sec, Jack Daniel's, Sour, Coca Cola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LONDON ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Rum, Gin, Triple Sec, Sour, Birra"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LONG ISLAND ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Rum, Gin, Triple Sec, Sour, Coca Cola"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Cocktail"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LONG BEACH ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Rum, Gin, Triple Sec, Sour, Succo di Cramberry"
+    },
+    {
+     "tipo": "voce",
+     "nome": "JAPAN ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Rum, Gin, Midori, Sour, Lemon Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MIAMI VICE ICE TEA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Rum, Gin, Blu Curacao, Sour, Lemon Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GREEN LIZARD",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Rum, Midori, Succo D'Ananas, Lemon Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FERNANDO",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Fernet, Coca Cola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "WHISKEY ALE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Whiskey Wild Turkey, Ginger Ale"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AMARANGE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Amaretto Disaronno, Succo d'Arancia"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PURPLE HAZE",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Liquore alla Violetta, Sour, Lemon Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AGUA DE VALENCIA",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Gin, Succo d'Arancia, Prosecco"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SEX ON THE BEACH",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Peach Tree, Succo d'Arancia, Cranberry"
+    },
+    {
+     "tipo": "voce",
+     "nome": "F**K ON THE BEACH",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vodka, Peach Tree, Midori, Succo d'Ananas, Cranberry"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FAUSTÒ",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Vecchia Romagna, Succo di Limone, Tamarindo, Tassoni"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAMPARI PASSION",
+     "prezzi": [
+      "7"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Arancia, Zucchero di Canna, Succo di Arancia"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOJITO",
+     "prezzi": [
+      "8"
+     ],
+     "col": "sx",
+     "descrizione": "Rum Bianco, Lime, Zucchero di Canna, Menta, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOJITO FIDEL",
+     "prezzi": [
+      "8"
+     ],
+     "col": "sx",
+     "descrizione": "Rum Bianco, Birra, Lime, Zucchero di Canna, Menta, Tabasco"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLACK MOJITO",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Rum Bianco, Liquore Liquirizia, Lime, Zucchero di Canna, Menta, Tabasco"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CUBA PESTATO",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Rum Bianco, Coca Cola, Lime, Zucchero di Canna"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIROSKA",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Lime, Zucchero di Canna, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIRINA",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Cachaca, Lime, Zucchero di Canna, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIRISSIMA",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Rum Bianco, Lime, Zucchero di Canna, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIRILLA",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Tequila, Lime, Zucchero di Canna, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIRIZIA",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Liquore Liquirizia, Lime, Zucchero di Canna, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CAIPIROTTO",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Montenegro, Lime, Zucchero di Canna, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CRANBERRY SPECIAL",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Gin, Lime, Zucchero di Canna, Succo di Cranberry"
+    },
+    {
+     "tipo": "voce",
+     "nome": "RUM COOLER",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Rum Bianco, Lime, Arancia, Zucchero di Canna, Angostura, Ginger Ale"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BOURB-ON THE USA",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Wild Turkey Bourbon, Succo di Lime, Ginger Ale"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PINA COLADA",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Rum, Batida De Cocco, Succo d'Ananas, Sciroppo di Cocco"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLACK RUSSIAN",
+     "prezzi": [
+      "8"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Kahlua"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Cocktail vintage"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BRONX",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Vermouth Dry, Vermouth Rosso, Gin Bulldog, Succo d'Arancia"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MANHATTAN",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Vermouth Rosso, Wild Turkey Rye Whiskey, Angostura"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MARTINI COCKTAIL",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Vermouth Dry, Gin Bulldog, Scorza di Limone"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VODKA MARTINI",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Vermouth Dry, Vodka, Scorza di Limone"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MARTINI PERFECT",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Gin Bulldog, Vermouth Dry, Vermouth Rosso, Scorza d'Arancia"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VESPER MARTINI",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Gin Bulldog, Vodka, Lillet Blanc"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BOULEVARDIER",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Campari, Vermouth Rosso, Wild Turkey Bourbon"
+    },
+    {
+     "tipo": "voce",
+     "nome": "JAPANASE SLIPPER",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Triple Sec, Midori, Succo di Limone"
+    },
+    {
+     "tipo": "voce",
+     "nome": "OLD FASHIONED",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Wild Turkey Bourbon, Zucchero, Angostura, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MARGARITA",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Tequila Espolon, Cointreau, Succo di Limone"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SIDECAR",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Cognac, Cointreau, Succo di Limone"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SAZERAC",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Cognac, Zucchero, Peichaud's Bitter, Assenzio"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AVIATION",
+     "prezzi": [
+      "9"
+     ],
+     "col": "sx",
+     "descrizione": "Gin Bulldog, Liquore alla Violetta, Lime, Maraschino"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TOMMY'S MARGARITA",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Mezcal, Nettare d'Agave, Succo di Lime"
+    },
+    {
+     "tipo": "voce",
+     "nome": "DAIQUIRI",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Rum, Sour"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MAI TAI",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Rum Chiaro, Rum Scuro, Triple Sec, Succo di Lime, Orzata"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GOD FATHER",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Scotch, Amaretto Disaronno"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GOD MOTHER",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Amaretto Disaronno"
+    },
+    {
+     "tipo": "voce",
+     "nome": "KAMIKAZE",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Vodka, Triple Sec, Succo di Limone"
+    },
+    {
+     "tipo": "voce",
+     "nome": "WHITE LADY",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Gin Bulldog, Cointreau, Succo di Limone"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FRENCH CONNECTION",
+     "col": "dx",
+     "descrizione": "Cognac, Amaretto Disaronno",
+     "prezzi": [
+      "9"
+     ]
+    },
+    {
+     "tipo": "voce",
+     "nome": "MARTINEZ",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Gin Bulldog, Vermouth Rosso, Maraschino, Orange Bitter"
+    },
+    {
+     "tipo": "voce",
+     "nome": "STINGER",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Cognac, Liquore alla Menta"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BIJOU",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Gin Bulldog, Vermouth Rosso, Chartreuse, Orange Bitter"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ANGELO AZZURRO",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Gin Bulldog, Cointreau, Blue Curacao"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BETWEEN THE SHEETS",
+     "prezzi": [
+      "9"
+     ],
+     "col": "dx",
+     "descrizione": "Brandy, Rum Bianco, Cointreau"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Cocktail analcolici"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FLORIDA",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Succo d'Arancia, Succo di Pompelmo, Sour, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "VIRGIN COLADA",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Succo d'Arancia, Sciroppo di Cocco"
+    },
+    {
+     "tipo": "voce",
+     "nome": "KISS ON THE BEACH",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Succo d'Ananas, Succo di Cramberry, Granatina"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SWEETY",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Succo d'Arancia, Succo d'Ananas, Sciroppo di Fragola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LOVELY",
+     "prezzi": [
+      "6"
+     ],
+     "col": "sx",
+     "descrizione": "Succo d'Arancia, Succo di Pompelmo, Sciroppo di Fragola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CARIBBEAN",
+     "prezzi": [
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "Succo d'Arancia, Succo di Limone, Scrioppo di Banana, Sciroppo di Mango"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SLIMER",
+     "prezzi": [
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "Succo d'Arancia, Sour, Sciroppo di Blu Curacao"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SHIRLEY TEMPLE",
+     "prezzi": [
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "Ginger Ale, Granatina"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOJO",
+     "prezzi": [
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "Lime, Zucchero, Menta, Succo di Pompelmo, Sour, Soda"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ZERO TONIC",
+     "prezzi": [
+      "6"
+     ],
+     "col": "dx",
+     "descrizione": "Amaro Analcolico, Acqua Tonica"
+    },
+    {
+     "tipo": "foto",
+     "immagine": "foto-cocktail"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Paninoteca"
+    },
+    {
+     "tipo": "intestazione",
+     "prezzi": [
+      "Panino",
+      "Piadina",
+      "Focaccia"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ROLLING STONES",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Cotto, Fontina, Salsa a scelta"
+    },
+    {
+     "tipo": "voce",
+     "nome": "IRON MAIDEN",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Mozzarella, Insalata, Pomodoro, Patè di Olive"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PINK FLOYD",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Crudo, Mozzarella, Salsa a scelta"
+    },
+    {
+     "tipo": "voce",
+     "nome": "LED ZEPPELIN",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Speck, Brie, Salsa a scelta"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MIND THE GAP",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Pancetta, Fontina, Senape, Pepe, Rucola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "DEEP PURPLE",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Cotto, Fontina, Insalata, Pomodoro, Maionese"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOTORHEAD",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Crudo, Mozzarella, Insalata, Pomodoro, Salsa Rosa"
+    },
+    {
+     "tipo": "voce",
+     "nome": "QUEENS OF THE STONE AGE",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Cotto, Scamorza, Rucola, Salsa Boscaiola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SPLIPKNOT",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Brie, Funghetti, Rucola, Salsa Boscaiola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CORNOLTIS",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Pancetta, Scamorza, Insalata, Patè di Olive"
+    },
+    {
+     "tipo": "voce",
+     "nome": "RAMONES",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Tonno, Mozzarella, Insalata, Salsa Tonnata"
+    },
+    {
+     "tipo": "voce",
+     "nome": "RED HOT CHILI PEPPERS",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Tonno, Mozzarella, Insalata, Tabasco, Salsa Piccante"
+    },
+    {
+     "tipo": "voce",
+     "nome": "NIRVANA",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Bresaola, Scamorza, Rucola, Funghetti, Salsa Boscaiola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PLASTIC MADE SOFA",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Bresaola, Brie, Rucola, Maionese"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ZZ TOP",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Speck, Scamorza, Funghetti, Maionese"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BURZUM",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "sx",
+     "descrizione": "Fontina, Olive, Insalata, Pomodoro, Maionese"
+    },
+    {
+     "tipo": "intestazione",
+     "prezzi": [
+      "Panino",
+      "Piadina",
+      "Focaccia"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AUDIOSLAVE",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "dx",
+     "descrizione": "Bresaola, Taleggio, Rucola"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AEROSMITH",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "dx",
+     "descrizione": "Cotto, Taleggio, Salsa ai Carciofi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SOUNDGARDEN",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "dx",
+     "descrizione": "Speck, Taleggio, Insalata, Funghetti"
+    },
+    {
+     "tipo": "voce",
+     "nome": "KINGS OF LION",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "dx",
+     "descrizione": "Tonno, Insalata, Pomodoro"
+    },
+    {
+     "tipo": "voce",
+     "nome": "GUNS'N ROSES",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "dx",
+     "descrizione": "Speck, Brie, Insalata, Pomodoro, Patè di Olive"
+    },
+    {
+     "tipo": "voce",
+     "nome": "CREEDENCE",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "dx",
+     "descrizione": "Speck, Scamorza, Salsa ai Carciofi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PANTERA",
+     "prezzi": [
+      "4,5",
+      "5,5",
+      "6,5"
+     ],
+     "col": "dx",
+     "descrizione": "Bresaola, Insalata, Olio, Salsa ai Carciofi"
+    },
+    {
+     "tipo": "voce",
+     "nome": "AC/DC",
+     "prezzi": [
+      "6",
+      "/",
+      "/"
+     ],
+     "col": "dx",
+     "descrizione": "Cotoletta, Mozzarella, Insalata, Pomodoro, Maionese"
+    },
+    {
+     "tipo": "voce",
+     "nome": "BLUR",
+     "prezzi": [
+      "/",
+      "/",
+      "7"
+     ],
+     "col": "dx",
+     "descrizione": "Cotto, Cotoletta, Mozzarella, Insalata, Pomodoro, Maionese"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TOAST",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx",
+     "descrizione": "Cotto, Fontina"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TOAST ROCK",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx",
+     "descrizione": "Crudo, Mozzarella"
+    },
+    {
+     "tipo": "voce",
+     "nome": "HOT DOG",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx",
+     "descrizione": "Pane, Wustel, Senape e Ketchup"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PANE E SALAME",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PANE E NUTELLA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PIADINA E NUTELLA",
+     "prezzi": [
+      "4"
+     ],
+     "col": "dx"
+    }
+   ]
+  },
+  {
+   "righe": [
+    {
+     "tipo": "titolo",
+     "testo": "Cucina"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TAGLIERE SALUMI E FORMAGGI",
+     "prezzi": [
+      "10"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "FRITTONE",
+     "prezzi": [
+      "12"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SPEEDY POLLO",
+     "prezzi": [
+      "4,5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "SPEEDY ALETTE MEXICO",
+     "prezzi": [
+      "4,5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "NUGGETS",
+     "prezzi": [
+      "4,5"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PATATINE FRITTE",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "MOZZARELLINE",
+     "prezzi": [
+      "4,5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "OLIVE ASCOLANE",
+     "prezzi": [
+      "4,5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "ANELLI DI CIPOLLA",
+     "prezzi": [
+      "4,5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "titolo",
+     "testo": "Stuzzicheria"
+    },
+    {
+     "tipo": "testo",
+     "testo": "Fino alle 21.00",
+     "stile": "piccolo"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TAGLIERE REEF (A PERSONA)",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "TAGLIERE VEG (A PERSONA)",
+     "prezzi": [
+      "3"
+     ],
+     "col": "sx"
+    },
+    {
+     "tipo": "voce",
+     "nome": "PIADIPIZZA",
+     "prezzi": [
+      "5"
+     ],
+     "col": "dx"
+    },
+    {
+     "tipo": "foto",
+     "immagine": "foto-panino"
+    }
+   ]
+  },
+  {
+   "immagine": "chiusura"
+  }
+ ]
+}

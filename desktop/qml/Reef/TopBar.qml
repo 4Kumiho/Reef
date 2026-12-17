@@ -34,6 +34,7 @@ Rectangle {
                 id: tab
                 readonly property bool on: modelData.v === "menu" ? Store.view === "menu"
                                          : modelData.v === "tavoli" ? (Store.view === "tavoli" || Store.view === "tavolo")
+                                         : modelData.v === "pdf" ? (Store.view === "pdf" || Store.view === "carta")
                                          : Store.view === modelData.v
                 width: lbl.implicitWidth + 36; height: 42
                 radius: 8
